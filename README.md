@@ -76,7 +76,7 @@ git clone https://github.com/aspire95/ads09.git
 cd ads09
 ```
 
----
+------
 
 ### Step 2 — Configure the Backend Environment
 
